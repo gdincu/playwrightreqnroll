@@ -1,0 +1,5 @@
+﻿{
+  "browser": "chromium",
+  "slowMo": 450,
+  "isHeadless": true
+}
